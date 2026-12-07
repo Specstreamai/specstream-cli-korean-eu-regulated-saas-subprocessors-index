@@ -1,0 +1,51 @@
+company_name,domain,vendor,service_category,processed_in,auth_label,hosting_platform,primary_cloud,dora_label,status,source
+Prezi,prezi.com,Allpago,Payments and Billing,United Kingdom,Enterprise Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://prezi.com/legal/subprocessors/
+FlippingBook,flippingbook.com,Zendesk,Support and Messaging,European Union,Enterprise Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://flippingbook.com/help/legal/subprocessors
+FlippingBook,flippingbook.com,Slack,Support and Messaging,European Union,Enterprise Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://flippingbook.com/help/legal/subprocessors
+BrowserStack,browserstack.com,Freshworks,Support and Messaging,Ireland,Enterprise Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.browserstack.com/sub-processors
+BrowserStack,browserstack.com,Orum,CRM and Sales,Ireland,Enterprise Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.browserstack.com/sub-processors
+FastSpring,fastspring.com,Sift,Payments and Billing,United Kingdom,Enterprise Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://fastspring.com/terms-use/subprocessors/
+Fly,fly.io,Plain,Support and Messaging,United Kingdom,Enterprise Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://fly.io/legal/sub-processors/
+Weezevent,weezevent.com,Worldline,Payments and Billing,France,Enterprise Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://weezevent.com/en-ca/subprocessors-notification/
+Airalo,airalo.com,Hotjar,Analytics and Observability,European Union,Enterprise Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://trust.airalo.com/subprocessors
+Sessionize,sessionize.com,Byteplant,Email and Marketing,European Union,Enterprise Companies,Microsoft IIS,Amazon Web Services,EU DORA Regulated,listed,https://sessionize.com/trust/subprocessors
+MakeCommerce,makecommerce.net,Zendesk,Support and Messaging,European Union,Enterprise Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://makecommerce.net/data-sub-processors/
+MakeCommerce,makecommerce.net,Slack,Support and Messaging,European Union,Enterprise Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://makecommerce.net/data-sub-processors/
+Pitchero,pitchero.com,GoCardless,Payments and Billing,United Kingdom,High Authority Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://www.pitchero.com/sub-processors
+Pexip Service,pexip.com,Mividas,Support and Messaging,European Union,High Authority Companies,Cloudflare,Google Cloud,EU DORA Regulated,listed,https://help.pexip.com/service/subprocessors.htm
+Grabyo,grabyo.com,Team Signable Ltd,Legal and Compliance,United Kingdom,High Authority Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://about.grabyo.com/gdpr-subprocessors/
+HeliumOS,helium.com,AppSignal,Analytics and Observability,Netherlands,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.helium.com/legal/subprocessors
+WOVN.io,wovn.io,Stripe,Payments and Billing,Ireland,High Authority Companies,Cloudflare,Stripe,EU DORA Regulated,listed,https://wovn.io/legal/subprocessors/
+Concord,concord.tech,Better Stack,Analytics and Observability,European Union,High Authority Companies,Vercel,Amazon Web Services,EU DORA Regulated,listed,https://www.concord.tech/legal/sub-processors
+E Learning mit Lecturio,lecturio.de,Kenjo,HR and Payroll,Germany,High Authority Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://www.lecturio.de/datenschutz/unterauftragsverarbeiter/
+Bonboarding,bonboarding.com,Stripe,Payments and Billing,European Union,High Authority Companies,Cloudflare,Cloudflare,EU DORA Regulated,listed,https://bonboarding.com/es/legal/subprocessors/
+Bonboarding,bonboarding.com,Crisp,Support and Messaging,European Union,High Authority Companies,Cloudflare,Cloudflare,EU DORA Regulated,listed,https://bonboarding.com/es/legal/subprocessors/
+Lusha,lusha.com,DocuSign,Legal and Compliance,Germany,High Authority Companies,Rhino Core Shield,Amazon Web Services,EU DORA Regulated,listed,https://www.lusha.com/subprocessors/
+Trillian,trillian.im,Stripe,Payments and Billing,Ireland,High Authority Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://trillian.im/legal/subprocessors/
+Euronext Corporate Solutions,euronext.com,apirsentralen ASA,Auth and Security,France,High Authority Companies,Amazon CloudFront,,EU DORA Regulated,listed,https://www.corporatesolutions.euronext.com/sub-processors
+Netop,netop.com,Salesforce,CRM and Sales,Germany,High Authority Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://netop.com/legal/sub-processors/
+Tungsten Automation,tungstenautomation.com,Microsoft,Payments and Billing,Ireland,High Authority Companies,Ecacc,Amazon Web Services,EU DORA Regulated,listed,https://trust.tungstenautomation.com/subprocessors
+Calilio,calilio.com,Crisp,Support and Messaging,France,High Authority Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://www.calilio.com/legal/subprocessors
+eSquirrel,esquirrel.com,Braintree,Payments and Billing,European Union,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://esquirrel.com/at/sub-processors/
+Rydoo,rydoo.com,Brevo,Email and Marketing,France,High Authority Companies,Microsoft Azure,Microsoft Azure,EU DORA Regulated,listed,https://trust.rydoo.com/subprocessors
+Vinspired,vinspired.com,Google Workspace,Email and Marketing,Ireland,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://vinspired.com/trust/sub-processors
+Workfeed,workfeed.io,PostHog,Analytics and Observability,Germany,High Authority Companies,Cloudflare,Google Cloud,EU DORA Regulated,listed,https://workfeed.io/list-of-sub-processors/
+Clevergy,clever.gy,Amplitude,Analytics and Observability,Germany,High Authority Companies,Cloudflare,Google Cloud,EU DORA Regulated,listed,https://clever.gy/subencargados-tratamiento/
+Cognism,cognism.com,HubSpot,CRM and Sales,Ireland,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://trust.cognism.com/subprocessors
+Evervault,evervault.com,3dsecure.io,Auth and Security,European Union,High Authority Companies,Vercel,Amazon Web Services,EU DORA Regulated,listed,https://trust.evervault.com/subprocessors
+Immersivelabs,immersivelabs.com,Zendesk,Support and Messaging,Ireland,High Authority Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://www.immersivelabs.com/legal-documents/sub-processor-list
+Lumiform,lumiformapp.com,Datadog,Analytics and Observability,Germany,High Authority Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://lumiformapp.com/legal/subprocessors
+OfficeRnD,officernd.com,Stripe,Payments and Billing,European Union,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.officernd.com/privacy/sub-processors/
+WorkWave,workwave.com,Gearset,CRM and Sales,United Kingdom,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.workwave.com/dpa-sub-processors
+Phantombuster,phantombuster.com,Amplitude,Analytics and Observability,France,High Authority Companies,Amazon S3,Amazon Web Services,EU DORA Regulated,listed,https://phantombuster.com/legal/subprocessors-personal-data/
+Cledara Limited,cledara.com,Atlassian,DevTools and CI,United Kingdom,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://trust.cledara.com/subprocessors
+Instatus,instatus.com,Paddle,Payments and Billing,United Kingdom,High Authority Companies,Vercel,Amazon Web Services,EU DORA Regulated,listed,https://instatus.com/he/policies/subprocessors
+Messente,messente.com,HubSpot,CRM and Sales,European Union,High Authority Companies,Nginx,HubSpot,EU DORA Regulated,listed,https://trust.messente.com/subprocessors
+Messente,messente.com,Sentry,Analytics and Observability,European Union,High Authority Companies,Nginx,HubSpot,EU DORA Regulated,listed,https://trust.messente.com/subprocessors
+Go Electra,go-electra.com,SAP,Payments and Billing,European Union,High Authority Companies,Amazon S3,Amazon Web Services,EU DORA Regulated,listed,https://trust.go-electra.com/subprocessors
+CloudM,cloudm.io,Jira,DevTools and CI,United Kingdom,High Authority Companies,Cloudflare,Anthropic,EU DORA Regulated,listed,https://www.cloudm.io/legal/sub-processors
+Weglot,weglot.com,Customer.io,Email and Marketing,European Union,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://trust.weglot.com/subprocessors
+Bedrock Learning,bedrocklearning.org,SendGrid,Email and Marketing,United Kingdom,High Authority Companies,Netlify,Microsoft Azure,EU DORA Regulated,listed,https://bedrocklearning.org/sub-processors/
+Ixopay,ixopay.com,Datadog,Analytics and Observability,France,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.ixopay.com/legal/subprocessors
+Klu Sales Simulator,klu.so,OpenPanel,Analytics and Observability,European Union,High Authority Companies,Vercel,Google Cloud,EU DORA Regulated,listed,https://klu.so/subprocessors
+Online Reisesuche,online-reisesuche.de,Speichert die Cookie Auswahl,Legal and Compliance,European Union,High Authority Companies,Apache,,EU DORA Regulated,listed,https://online-reisesuche.de/subprocessors
